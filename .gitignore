@@ -1,0 +1,42 @@
+# ==================== Java / Maven ====================
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+
+target/
+
+# ==================== IDE ====================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==================== Spring Boot ====================
+application-local.yml
+application-local.properties
+
+# ==================== Node / Vue ====================
+node_modules/
+dist/
+*.local
+
+# ==================== OS ====================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==================== Env / Secrets ====================
+*.env
+*.pem
+*.key
+
+# ==================== Build ====================
+*.tsbuildinfo
